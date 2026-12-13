@@ -1,0 +1,7 @@
+# Word and Office lock files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
